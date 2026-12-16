@@ -34,11 +34,11 @@ Beach <sup>[1](#myfootnote1)</sup>
 <h2>Latest Blog Posts:</h2>
 
 <!-- BLOG-POST-LIST:START -->
-- [The AMD EPYC Chips for Home Servers](https://robwiederstein.org/2025/06/29/the-amd-epyc-chips-for-home-servers/)
-- [Map of Central America](https://robwiederstein.org/2024/12/05/map-of-central-america/)
-- [ggplot2 Map of Amelia Earhart&#39;s Last Flight](https://robwiederstein.org/2024/11/06/ggplot2-map-of-amelia-earhart-s-last-flight/)
-- [Monthly Percentage Change in Production with Dplyr](https://robwiederstein.org/2024/10/08/monthly-percentage-change-in-prod/)
-- [Forecasting U.S. High School Football Participation](https://robwiederstein.org/2024/10/05/forecasting-u-s-high-school-football-participation/)
+- [Part 1: An opinionated AI stack](https://robwiederstein.org/2026/12/15/an-opinionated-ai-stack/)
+- [Part 2: Being thrifty in AI model selection](https://robwiederstein.org/2026/12/15/being-thrifty-in-ai-model-selection/)
+- [Part 3: The Pareto frontier in AI model selection](https://robwiederstein.org/2026/12/15/the-pareto-frontier-in-ai-model-selection/)
+- [Part 4: Dynamic selection of AI models](https://robwiederstein.org/2026/12/15/dynamic-selection-of-ai-models/)
+- [Part 5: Good enough AI](https://robwiederstein.org/2026/12/15/good-enough-ai/)
 <!-- BLOG-POST-LIST:END -->
 
 <h2> Proficient in:</h2>
