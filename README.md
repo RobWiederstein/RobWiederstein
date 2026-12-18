@@ -34,11 +34,11 @@ Beach <sup>[1](#myfootnote1)</sup>
 <h2>Latest Blog Posts:</h2>
 
 <!-- BLOG-POST-LIST:START -->
-- [Part 1: An opinionated AI stack](https://robwiederstein.org/2026/12/15/an-opinionated-ai-stack/)
-- [Part 2: Being thrifty in AI model selection](https://robwiederstein.org/2026/12/15/being-thrifty-in-ai-model-selection/)
-- [Part 3: The Pareto frontier in AI model selection](https://robwiederstein.org/2026/12/15/the-pareto-frontier-in-ai-model-selection/)
-- [Part 4: Dynamic selection of AI models](https://robwiederstein.org/2026/12/15/dynamic-selection-of-ai-models/)
-- [Part 5: Good enough AI](https://robwiederstein.org/2026/12/15/good-enough-ai/)
+- [Part 5: Good enough AI](https://www.robwiederstein.org/posts/2026-12-15-good-enough-ai/)
+- [Part 4: Dynamic selection of AI models](https://www.robwiederstein.org/posts/2026-12-15-dynamic-selection-of-ai-models/)
+- [Part 3: The Pareto frontier in AI model selection](https://www.robwiederstein.org/posts/2026-12-15-the-pareto-frontier-in-ai-model-selection/)
+- [Part 2: Being thrifty in AI model selection](https://www.robwiederstein.org/posts/2026-12-15-being-thrifty-in-ai-model-selection/)
+- [Part 1: An opinionated AI stack](https://www.robwiederstein.org/posts/2026-12-15-an-opinionated-ai-stack/)
 <!-- BLOG-POST-LIST:END -->
 
 <h2> Proficient in:</h2>
